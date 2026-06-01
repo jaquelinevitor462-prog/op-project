@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>OP光谱现场 | 数字体验网站</title>
+    <meta name="description" content="OP光谱现场，一个为品牌、展览与数字产品打造沉浸体验的网站。">
+    <link rel="preload" href="assets/hero-city.png" as="image">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="progress" aria-hidden="true"></div>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="OP光谱现场首页">
+        <span class="brand-mark">OP</span>
+        <span>光谱现场</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#works">作品</a>
+        <a href="#engine">引擎</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换明暗主题">
+        <span aria-hidden="true">◐</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-media" src="assets/hero-city.png" alt="抽象未来城市、光轨和建筑剪影组成的沉浸式视觉背景">
+        <canvas class="hero-canvas" data-particles aria-hidden="true"></canvas>
+        <div class="hero-shade" aria-hidden="true"></div>
+
+        <div class="hero-inner reveal">
+          <p class="eyebrow">Digital experience studio</p>
+          <h1 id="hero-title">OP光谱现场</h1>
+          <p class="hero-copy">把品牌、数据、空间和互动揉成一个会呼吸的网站。第一屏就开场，继续往下就是完整的现场。</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#works">看作品 <span aria-hidden="true">↘</span></a>
+            <a class="button ghost" href="#contact">约一个项目 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="signal-strip" aria-label="现场状态">
+          <span><b data-count="18">0</b> 个体验模块</span>
+          <span><b data-count="92">0</b>% 交互完成度</span>
+          <span><b data-clock>--:--</b> 当前时间</span>
+        </div>
+      </section>
+
+      <section class="intro section reveal" aria-labelledby="intro-title">
+        <div class="section-kicker">为什么它不普通</div>
+        <div class="intro-grid">
+          <h2 id="intro-title">它不是一张漂亮海报，而是一套可直接交付的数字现场。</h2>
+          <p>页面有视觉资产、动效系统、响应式布局、作品筛选、主题切换、滚动反馈和真实内容结构。既能当品牌官网，也能继续扩展成产品发布页、个人作品集或活动入口。</p>
+        </div>
+      </section>
+
+      <section class="works section" id="works" aria-labelledby="works-title">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-kicker">Selected works</div>
+            <h2 id="works-title">三组视觉方向，一屏看见气质。</h2>
+          </div>
+          <div class="filters" aria-label="作品筛选">
+            <button type="button" class="filter active" data-filter="all">全部</button>
+            <button type="button" class="filter" data-filter="brand">品牌</button>
+            <button type="button" class="filter" data-filter="data">数据</button>
+            <button type="button" class="filter" data-filter="space">空间</button>
+          </div>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card reveal" data-category="brand">
+            <img src="assets/work-orbit.png" alt="紫红与青绿色光轨环绕的品牌视觉图">
+            <div class="work-body">
+              <span>Brand system</span>
+              <h3>轨道品牌页</h3>
+              <p>适合新品发布、工作室主页和高辨识度的活动主视觉。</p>
+            </div>
+          </article>
+          <article class="work-card reveal" data-category="data">
+            <img src="assets/work-signal.png" alt="橙色和金色光线构成的数据信号视觉图">
+            <div class="work-body">
+              <span>Data story</span>
+              <h3>信号叙事</h3>
+              <p>把复杂数据压成可浏览、可比较、可行动的页面节奏。</p>
+            </div>
+          </article>
+          <article class="work-card reveal" data-category="space">
+            <img src="assets/work-depth.png" alt="青绿与紫色空间层次构成的沉浸视觉图">
+            <div class="work-body">
+              <span>Spatial web</span>
+              <h3>深度空间</h3>
+              <p>为展厅、艺术项目和线下活动建立一个有纵深的入口。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="engine section" id="engine" aria-labelledby="engine-title">
+        <div class="section-kicker reveal">Experience engine</div>
+        <h2 id="engine-title" class="reveal">从第一秒到转化，每一段都有用。</h2>
+        <div class="engine-layout">
+          <div class="engine-panel reveal">
+            <div class="dial" data-dial>
+              <span>01</span>
+            </div>
+            <h3>视觉先声</h3>
+            <p>首屏使用项目内位图资产和轻量粒子层，保证打开就有记忆点。</p>
+          </div>
+          <div class="engine-panel reveal">
+            <div class="dial" data-dial>
+              <span>02</span>
+            </div>
+            <h3>内容骨架</h3>
+            <p>标题、作品、能力和联系入口分层清楚，后续接真实业务内容很顺。</p>
+          </div>
+          <div class="engine-panel reveal">
+            <div class="dial" data-dial>
+              <span>03</span>
+            </div>
+            <h3>交互反馈</h3>
+            <p>滚动揭示、筛选状态、主题切换和计数动画让页面有手感。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="marquee" aria-label="关键词">
+        <div class="marquee-track">
+          <span>视觉资产</span><span>响应式</span><span>交互动效</span><span>品牌叙事</span><span>作品集</span><span>发布页</span>
+          <span>视觉资产</span><span>响应式</span><span>交互动效</span><span>品牌叙事</span><span>作品集</span><span>发布页</span>
+        </div>
+      </section>
+
+      <section class="contact section reveal" id="contact" aria-labelledby="contact-title">
+        <div>
+          <div class="section-kicker">Start now</div>
+          <h2 id="contact-title">这个文件夹，现在已经有一个能拿得出手的网站。</h2>
+          <p>继续往里加你的名字、项目、产品或联系方式，它就能变成真正上线的版本。</p>
+        </div>
+        <a class="button primary big" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>OP光谱现场</span>
+      <span>Built in this folder · 2026</span>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
